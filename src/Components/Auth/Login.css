@@ -1,0 +1,115 @@
+body {
+    background-color: #F8FAFC;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.container {
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    width: 70vw;
+    height: 70vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 20%);
+}
+
+.left-side {
+    width: 60%;
+    height: 100%;
+    float: left;
+    background-color: #E0E7FF;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: flex-start;
+    text-align: start;
+    line-height: 1.5;
+}
+.left-side >h1{
+    padding-top: 12% ;
+    padding-left: 10%;
+    font-size: 3.1rem;
+    margin-bottom: 50px;
+}
+.left-side >p{
+    padding-left: 10%;
+    font-size: 1.3rem;
+    margin-bottom: 50px;
+    max-width: 500px;
+}
+
+.right-side {
+    background-color: #FFFFFF;
+    width: 40%;
+    height: 100%;
+    float: right;
+    position: relative;
+    display: flex;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    gap: 30px;
+    color: #1F2937;
+    text-align: center;
+}
+form input {
+    padding: 10px;
+    border: 1px solid #D1D5DB;
+    border-radius: 5px;
+    font-size: 16px;
+    
+}
+
+form>button{
+    background-color: #4338CA;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+form>button:hover {
+    background-color: #3730A3;
+}
+
+.google {
+    background-color: #FFFFFF;
+    border: 1px solid #D1D5DB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #1F2937;
+    border-radius: 30px;
+    color: #1F2937;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.google>svg {
+    width: 20px;
+    height: 20px;
+    
+}
+.google:hover {
+    background-color: #F3F4F6;
+    
+}
